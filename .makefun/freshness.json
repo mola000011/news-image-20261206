@@ -1,0 +1,207 @@
+{
+  "scheme": "drand-quicknet",
+  "chain": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "round": 34571280,
+  "signature": "a9a5e17619f01297f75ee363c8607b198ecda562d879150d5ea8b0ee801bf5ae20a2254831e559459997dd86cc86b165",
+  "wallet": "Cm1fCe7HayGy5Mb5YFmPHVPJCMbSj35ZYURAMo91Qfy9",
+  "entries": [
+    {
+      "tile": "LEAD — OIL CHIEF HELD IN JAKARTA",
+      "source": "Polda Metro Jaya statement, 5 Dec 2026 (via detikcom / CNBC Indonesia)",
+      "date": "5 Dec 2026",
+      "quote": "Pertamina Hulu Energi chief Sunaryanto detained over alleged ITE Law breaches | ARRESTED 2 DEC · SOEKARNO-HATTA | HELD 3 DEC · POLDA METRO | POLICE CONFIRM 5 DEC"
+    },
+    {
+      "tile": "MARKETS — BITCOIN CRASHES 25% IN A WEEK",
+      "source": "Binance via Finnhub, 6 Dec 00:10 UTC",
+      "date": "6 Dec 2026",
+      "quote": "$43,168 · −25% in a week"
+    },
+    {
+      "tile": "MIDDLE EAST — NO NEW STRIKE — WAR TALK GROWS",
+      "source": "NYT / Axios / NewsNation, 4 Dec 2026 — tanker-mine claims UNVERIFIED",
+      "date": "4 Dec 2026",
+      "quote": "Eisenkot deadline is today"
+    },
+    {
+      "tile": "INDONESIA — PAPUA TOLL: 62 DEAD, 69 HURT",
+      "source": "Polri presser, Jayapura, 4 Dec 2026",
+      "date": "4 Dec 2026",
+      "quote": "62 dead, 69 hurt — per Polri"
+    },
+    {
+      "tile": "UNITED STATES — FORT HOOD KILLER EXECUTED",
+      "source": "Reuters, 5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "Killed 13 in 2009; shot 5 Dec"
+    },
+    {
+      "tile": "CHINA — TUNNEL BLAZE KILLS 26",
+      "source": "Chinese state media, 5–6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Truck fire in Fujian tunnel"
+    },
+    {
+      "tile": "PAKISTAN — 8 DEAD IN MINE CAMP ATTACK",
+      "source": "Reports, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "8 dead; 2 Australians held"
+    },
+    {
+      "tile": "CHESS · TONIGHT — G10 TONIGHT: GUKESH MUST WIN",
+      "source": "FIDE / Chess.com, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "G10 tonight, 21:00 WIB"
+    },
+    {
+      "tile": "GULF — F-16 DOWN NEAR HORMUZ",
+      "source": "US CENTCOM / reports, 5–6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Pilot rescued; cause not stated"
+    },
+    {
+      "tile": "TECH — NVIDIA DELAYS ITS 10-Q",
+      "source": "Senate hearing reports, 4–5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "'I do not recall' 250+ times"
+    },
+    {
+      "tile": "SPAIN — PP WINS, SÁNCHEZ QUITS",
+      "source": "Election reports, 30 Nov–1 Dec 2026",
+      "date": "1 Dec 2026",
+      "quote": "Sánchez quits as leader"
+    },
+    {
+      "tile": "ASIA — KIM MEETS XI IN BEIJING",
+      "source": "Reports, 2 Dec 2026",
+      "date": "2 Dec 2026",
+      "quote": "Xi pledges 'steadfast support'"
+    },
+    {
+      "tile": "GAZA — RAINS FLOOD GAZA TENT CAMPS",
+      "source": "Aid groups, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "1.4M displaced face cold, disease"
+    },
+    {
+      "tile": "UKRAINE — 600,000+ RUSSIANS KILLED",
+      "source": "MI6 chief statement, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "MI6: toll past 600,000"
+    },
+    {
+      "tile": "TECH · USA — TSMC BREAKS GROUND IN ARIZONA",
+      "source": "Reports, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Fifth fab starts; Trump attends"
+    },
+    {
+      "tile": "UNITED NATIONS — HORMUZ COULD REOPEN — UN",
+      "source": "UN, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "If US respects Iran's rights"
+    },
+    {
+      "tile": "UNITED STATES — BOLTON SENTENCED: 6 MONTHS",
+      "source": "AFP/AP, 4 Dec 2026",
+      "date": "4 Dec 2026",
+      "quote": "Self-surrenders 8 Feb 2027"
+    },
+    {
+      "tile": "UNITED STATES — WALTZ IS NEW PRESS SECRETARY",
+      "source": "Reports, 5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "UN envoy becomes spokesman"
+    },
+    {
+      "tile": "ECUADOR — EL NIÑO RAINS KILL 34",
+      "source": "Reports, 30 Nov 2026",
+      "date": "6 Dec 2026",
+      "quote": "Ecuador, Peru in emergency"
+    },
+    {
+      "tile": "MIGRATION — 23 DROWN OFF TUNISIA",
+      "source": "Reports, 4 Dec 2026",
+      "date": "4 Dec 2026",
+      "quote": "Boat sank 4 Dec; incl. 4 children"
+    },
+    {
+      "tile": "AFRICA — REBELS SEIZE LUVUNGI",
+      "source": "Reports, 1 Dec 2026",
+      "date": "1 Dec 2026",
+      "quote": "Residents flee toward Burundi"
+    },
+    {
+      "tile": "YEMEN — COALITION HITS HOUTHIS",
+      "source": "Saudi-led coalition, 30 Nov–4 Dec 2026",
+      "date": "4 Dec 2026",
+      "quote": "Shrapnel injures 4 in Riyadh"
+    },
+    {
+      "tile": "ENERGY — OPEC+ HOLDS OUTPUT",
+      "source": "Reports, 30 Nov 2026",
+      "date": "6 Dec 2026",
+      "quote": "Hold Q1 2027 targets in principle"
+    },
+    {
+      "tile": "LEBANON — HEZBOLLAH GOES POLITICAL",
+      "source": "Reports, 5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "Amid Beirut protests"
+    },
+    {
+      "tile": "EUROPE — FRANCE HALVES RUSSIAN VISAS",
+      "source": "French FM Barrot, 5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "Tourist visas cut 2025–2027"
+    },
+    {
+      "tile": "GAZA — GAZA FORCE GETS GO-AHEAD",
+      "source": "Reports, 1 Dec 2026",
+      "date": "1 Dec 2026",
+      "quote": "Morocco, Uganda troops due"
+    },
+    {
+      "tile": "EUROPE — RUSSIA SUMMONS ENVOYS",
+      "source": "Reports, 5 Dec 2026",
+      "date": "5 Dec 2026",
+      "quote": "'Forged' Macron transcript row"
+    },
+    {
+      "tile": "UNITED STATES — PRINCETON SCHOLAR FREED",
+      "source": "SCMP, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Freed after judge's ruling"
+    },
+    {
+      "tile": "VENEZUELA — GONZÁLEZ COMES HOME",
+      "source": "Reports, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Returns after 27 months in exile"
+    },
+    {
+      "tile": "UNITED STATES — FOREST NAMED FOR JOHN WAYNE",
+      "source": "Reports, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "California forest renamed"
+    },
+    {
+      "tile": "EUROPE — GREEK TAX SITE HACKED",
+      "source": "Reports, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Tax portal taken offline"
+    },
+    {
+      "tile": "CHINA — CHINA TESTS SPACE INTERCEPT",
+      "source": "Reuters, 6 Dec 2026",
+      "date": "6 Dec 2026",
+      "quote": "Satellite intercept tested"
+    },
+    {
+      "tile": "SRI LANKA — CYCLONE KILLS 250+",
+      "source": "AP, 4 Dec 2026",
+      "date": "4 Dec 2026",
+      "quote": "Ditwah toll past 250 in Sri Lanka"
+    }
+  ]
+}
